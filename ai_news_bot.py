@@ -1,10 +1,11 @@
+import os
 import requests
 from datetime import datetime
 
 # ========== CONFIGURATION ==========
-TELEGRAM_TOKEN = "YOUR_BOT_TOKEN_HERE"
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 CHAT_ID = "7690218129"
-NEWS_API_KEY = "YOUR_NEWSAPI_KEY_HERE"  # Get free at newsapi.org
+NEWS_API_KEY = os.environ.get("NEWS_API_KEY")
 # ====================================
 
 def get_ai_news():
